@@ -1,0 +1,51 @@
+﻿@model IEnumerable<AvengerMisionesMVC.Models.Mision>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Titulo)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Amenaza)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Estado)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.IdHeroe)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Titulo)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Amenaza)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Estado)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.IdHeroe)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.IDMision }) |
+            @Html.ActionLink("Details", "Details", new { id=item.IDMision }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.IDMision })
+        </td>
+    </tr>
+}
+
+</table>

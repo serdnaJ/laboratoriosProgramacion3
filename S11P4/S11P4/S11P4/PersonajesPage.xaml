@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="S11P4.PersonajesPage"
+    xmlns="http://schemas.microsoft.com/dotnet/maui/global"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:d="http://schemas.microsoft.com/dotnet/maui/global/design"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:local="clr-namespace:S11P4"
+    mc:Ignorable="d">
+    
+        <Grid RowDefinitions="Auto,*" Grid.Row="1">
+        <Label
+                HorizontalOptions="Center"
+                Text="Personajes de Rickand Morty"
+                FontSize="20"
+                />
+        <CollectionView x:Name="PersonajesList" Grid.Row="1">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <HorizontalStackLayout Padding="5" Spacing="5">
+                        <Image Source="{Binding image}"
+                               WidthRequest="60" HeightRequest="60"
+                               Aspect="AspectFit"/>
+
+                        <VerticalStackLayout VerticalOptions="Center">
+                            <Label Text="{Binding name}" FontAttributes="Bold"/>
+                            <Label Text="{Binding species}" FontAttributes="Italic"/>
+
+                        </VerticalStackLayout>
+                    </HorizontalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

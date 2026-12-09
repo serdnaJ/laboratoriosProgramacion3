@@ -1,0 +1,45 @@
+﻿@model IEnumerable<S3P4.Models.Estudiante>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.estudianteNombre)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.estudianteEdad)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.estudianteCarrera)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.estudianteNombre)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.estudianteEdad)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.estudianteCarrera)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.estudianteId }) |
+            @Html.ActionLink("Details", "Details", new { id=item.estudianteId }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.estudianteId })
+        </td>
+    </tr>
+}
+
+</table>

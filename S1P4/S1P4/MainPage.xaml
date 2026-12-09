@@ -1,0 +1,20 @@
+﻿<ContentPage x:Class="S1P4.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label Text="Bienvenido al universo de RICK y MORTY" 
+                   FontSize="20"
+                   HorizontalOptions="Center"
+                   />
+            <Button Text="Ir a Personajes"
+                    FontSize="20"
+                    Clicked="OnVerNavigateClicked"
+                    HorizontalOptions="Center"
+                    />
+
+    </ScrollView>
+
+</ContentPage>
